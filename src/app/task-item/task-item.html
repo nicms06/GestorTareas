@@ -1,0 +1,7 @@
+<div>
+    <input type="checkbox" [(ngModel)] = "infoTarea.completada">
+    <span [ngClass]="{'tachado' : infoTarea.completada}">
+        {{infoTarea.nombre}}
+    </span>
+    <button (click)="eliminarTarea()">Eliminar Tarea</button>
+</div>
