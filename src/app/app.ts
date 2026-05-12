@@ -1,12 +1,10 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
-import { TaskItem } from './task-item/task-item';
-import { ListaTareas } from './lista-tareas/lista-tareas';
-import { Formulario } from './formulario/formulario';
+import { TaskList } from './task-list/task-list'
+import { Form } from './form/form';
 
 @Component({
   selector: 'app-root',
-  imports: [ListaTareas, Formulario],
+  imports: [Form, TaskList],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })

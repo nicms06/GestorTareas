@@ -1,5 +1,5 @@
 import { Component, EventEmitter, Input, Output } from '@angular/core';
-import { Tarea } from './tarea.model';
+import { Task } from '../core/models/task.model';
 import { FormsModule } from '@angular/forms';
 import { CommonModule } from '@angular/common';
 
@@ -10,12 +10,11 @@ import { CommonModule } from '@angular/common';
   styleUrl: './task-item.scss',
 })
 export class TaskItem {
-  @Input() infoTarea! : Tarea;
-  @Output() notificarEliminacion = new EventEmitter<number>();
+  @Input() infoTask! : Task;
+  @Output() notifyDeletion = new EventEmitter<number>();
 
-  eliminarTarea(){
-    this.notificarEliminacion.emit(this.infoTarea.id);
-  }
-
+  deleteTask(){
+    this.notifyDeletion.emit(this.infoTask.id);
+  };
 }
 

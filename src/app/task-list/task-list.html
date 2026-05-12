@@ -1,0 +1,10 @@
+<ul>
+    @for (task of tasks; track task.id){
+        <li>
+            <app-task-item
+            [infoTask] = "task"
+            (notifyDeletion)="removeTaskFromArray($event)">
+            </app-task-item>
+        </li>
+    }
+</ul>
